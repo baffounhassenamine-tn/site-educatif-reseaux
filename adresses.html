@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les adresses réseaux</title>
+    <link rel="stylesheet" href="adresses.css">
+</head>
+<body>
+    <div class="header">Bienvenue à mon site Web - Réseau Informatique</div>
+    <div class="menu">
+        <a href="accueil.html">Accueil</a>
+        <a href="definition.html">Définition de réseau informatique</a>
+        <a href="types.html">Les types de réseaux</a>
+        <a href="composants.html">Les composants de réseaux</a>
+        <a href="adresses.html">Les adresses réseaux</a>
+        <a href="architecture.html">Architecture client</a>
+        <a href="qcm.html">QCM</a>
+    </div>
+
+    <div class="content">
+        <h1>Les adresses réseaux</h1>
+        <p>
+            Les adresses réseaux sont des éléments fondamentaux pour la communication entre les appareils sur un réseau. Elles permettent d'identifier de manière unique chaque appareil et de garantir que les données sont acheminées correctement. Dans cette section, nous allons explorer les concepts clés tels que les adresses IP, les masques de sous-réseau, les classes d'adresses IP, les adresses MAC et les passerelles par défaut.
+        </p>
+
+        <h2>1. Adresse IP</h2>
+        <p>
+            Une adresse IP (Internet Protocol) est un identifiant unique attribué à chaque appareil connecté à un réseau. Elle permet de localiser et de communiquer avec cet appareil. Il existe deux versions principales d'adresses IP :
+        </p>
+        <ul>
+            <li><strong>IPv4</strong> : La version la plus courante, composée de 4 nombres entre 0 et 255 (exemple : 192.168.1.1).</li>
+            <li><strong>IPv6</strong> : Une version plus récente, conçue pour remplacer IPv4 en raison de l'épuisement des adresses IPv4 (exemple : 2001:0db8:85a3:0000:0000:8a2e:0370:7334).</li>
+        </ul>
+        <img src="téléchargement.png" alt="Comparaison IPv4 et IPv6">
+        <p>
+            IPv4 est encore largement utilisé, mais IPv6 gagne en popularité en raison de son espace d'adressage beaucoup plus large.
+        </p>
+
+        <h2>2. Masque de sous-réseau</h2>
+        <p>
+            Le masque de sous-réseau est utilisé pour diviser une adresse IP en deux parties : l'identifiant du réseau et l'identifiant de l'hôte. Par exemple, avec l'adresse IP <code>192.168.1.1</code> et le masque <code>255.255.255.0</code>, l'identifiant du réseau est <code>192.168.1.0</code> et l'identifiant de l'hôte est <code>0.0.0.1</code>.
+        </p>
+        <img src="images (1).png" alt="Masque de sous-réseau">
+        <p>
+            Le masque de sous-réseau est essentiel pour la segmentation des réseaux et la gestion des adresses IP.
+        </p>
+
+        <h2>3. Classes d'adresses IP</h2>
+        <p>
+            Les adresses IPv4 sont divisées en classes pour faciliter leur gestion. Voici un aperçu des principales classes :
+        </p>
+        <ul>
+            <strong>Classe A</strong> : Pour les très grands réseaux (exemple : 1.0.0.0 à 126.0.0.0). <br>
+            <strong>Classe B</strong> : Pour les réseaux de taille moyenne (exemple : 128.0.0.0 à 191.255.0.0). <br>
+            <strong>Classe C</strong> : Pour les petits réseaux (exemple : 192.0.0.0 à 223.255.255.0). <br>
+            <strong>Classe D</strong> : Réservée pour le multicast (exemple : 224.0.0.0 à 239.255.255.255). <br>
+            <strong>Classe E</strong> : Réservée pour des usages futurs (exemple : 240.0.0.0 à 255.255.255.255). <br>
+        </ul>
+        <img src="c:\Users\BAFFOUN\Documents\Devoir de controle n°4 (STI)\media\téléchargement (1).jpg" alt="Classes d'adresses IP">
+        <p>
+            Chaque classe est adaptée à des besoins spécifiques en termes de taille de réseau.
+        </p>
+
+        <h2>4. Adresse MAC</h2>
+        <p>
+            L'adresse MAC (Media Access Control) est un identifiant unique attribué à chaque carte réseau. Elle est utilisée pour identifier les appareils au niveau de la couche liaison de données (couche 2 du modèle OSI). Une adresse MAC est généralement représentée sous la forme <code>00:1A:2B:3C:4D:5E</code>.
+        </p>
+        <img src="c:\Users\BAFFOUN\Documents\Devoir de controle n°4 (STI)\media\téléchargement (2).jpg" alt="Adresse MAC">
+        <p>
+            Contrairement à une adresse IP, une adresse MAC est fixe et ne change pas.
+        </p>
+
+        <h2>5. Passerelle par défaut</h2>
+        <p>
+            La passerelle par défaut est l'adresse IP du routeur qui permet à un appareil de communiquer avec des réseaux externes. Par exemple, dans un réseau domestique, la passerelle par défaut est souvent l'adresse IP du routeur (exemple : 192.168.1.1).
+        </p>
+        <img src="images.jpg" alt="Passerelle par défaut">
+        <p>
+            Sans passerelle par défaut, un appareil ne peut pas accéder à des réseaux externes, comme Internet.
+        </p>
+    </div>
+
+    <footer>
+        &copy; 2025 Hsan Amine Baffoun - 3ème Info 2. Tous droits réservés.
+    </footer>
+</body>
+</html>

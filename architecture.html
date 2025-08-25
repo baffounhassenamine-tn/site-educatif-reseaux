@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture réseau : Poste à poste et client-serveur</title>
+    <link rel="stylesheet" href="architecture.css">
+</head>
+<body>
+    <div class="header">Bienvenue à mon site Web - Réseau Informatique</div>
+    <div class="menu">
+        <a href="accueil.html">Accueil</a>
+        <a href="definition.html">Définition de réseau informatique</a>
+        <a href="types.html">Les types de réseaux</a>
+        <a href="composants.html">Les composants de réseaux</a>
+        <a href="adresses.html">Les adresses réseaux</a>
+        <a href="architecture.html">Architecture réseau</a>
+        <a href="qcm.html">QCM</a>
+    </div>
+
+    <div class="content">
+        <h1>Architecture réseau : Poste à poste et client-serveur</h1>
+        <p>
+            Les réseaux informatiques peuvent être organisés selon différentes architectures. Les deux principales sont l'<strong>architecture poste à poste (peer-to-peer)</strong> et l'<strong>architecture client-serveur</strong>. Chacune a ses avantages, ses inconvénients et ses cas d'utilisation spécifiques. Découvrons-les en détail.
+        </p>
+
+        <h2>1. Architecture poste à poste (Peer-to-Peer)</h2>
+        <p>
+            Dans une architecture poste à poste, tous les appareils (ou "postes") du réseau ont des rôles égaux. Chaque appareil peut à la fois partager des ressources (fichiers, imprimantes, etc.) et accéder aux ressources partagées par les autres appareils. Il n'y a pas de serveur centralisé.
+        </p>
+        <img src="" alt="Architecture poste à poste">
+        <h3>Caractéristiques :</h3>
+        <ul>
+            <strong>Décentralisation</strong> : Aucun appareil ne contrôle le réseau. <br>
+            <strong>Simplicité</strong> : Facile à mettre en place, idéal pour les petits réseaux. <br>
+            <strong>Coût réduit</strong> : Pas besoin d'un serveur dédié. <br>
+            <strong>Flexibilité</strong> : Les appareils peuvent rejoindre ou quitter le réseau facilement. <br>
+        </ul>
+        <h3>Cas d'utilisation :</h3>
+        <ul>
+            Partage de fichiers entre quelques ordinateurs. <br>
+            Réseaux domestiques ou de petites entreprises. <br>
+            Applications de partage de données comme BitTorrent. <br>
+        </ul>
+        <h2>2. Architecture client-serveur</h2>
+        <p>
+            Dans une architecture client-serveur, les rôles sont clairement définis :
+        </p>
+        <ul>
+            <strong>Client</strong> : Demande des services ou des ressources (exemple : navigateur web). <br>
+            <strong>Serveur</strong> : Fournit des services ou des ressources (exemple : serveur web). <br>
+        </ul>
+        <img src="c:\Users\BAFFOUN\Documents\Devoir de controle n°4 (STI)\media\fv.png" alt="Architecture client-serveur">
+        <h3>Caractéristiques :</h3>
+        <ul>
+            <strong>Centralisation</strong> : Le serveur gère les ressources et les services. <br>
+            <strong>Évolutivité</strong> : Adapté aux grands réseaux avec de nombreux clients. <br>
+            <strong>Sécurité</strong> : Le serveur peut contrôler l'accès aux ressources. <br>
+            <strong>Maintenance</strong> : Plus complexe à gérer en raison de la centralisation. <br>
+        </ul>
+        <h3>Cas d'utilisation :</h3>
+        <ul>
+            Sites web et applications en ligne (exemple : Google, Facebook). <br>
+            Bases de données centralisées. <br>
+            Réseaux d'entreprise avec des centaines d'utilisateurs. <br>
+        </ul>
+
+        <h2>3. Comparaison des deux architectures</h2>
+        <p>
+            Voici un tableau comparatif pour mieux comprendre les différences entre les deux architectures :
+        </p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Aspect</th>
+                    <th>Poste à poste</th>
+                    <th>Client-serveur</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Coût</strong></td>
+                    <td>Faible</td>
+                    <td>Élevé (nécessite un serveur dédié)</td>
+                </tr>
+                <tr>
+                    <td><strong>Complexité</strong></td>
+                    <td>Simple</td>
+                    <td>Complexe</td>
+                </tr>
+                <tr>
+                    <td><strong>Évolutivité</strong></td>
+                    <td>Limitée</td>
+                    <td>Élevée</td>
+                </tr>
+                <tr>
+                    <td><strong>Sécurité</strong></td>
+                    <td>Moins sécurisé</td>
+                    <td>Plus sécurisé</td>
+                </tr>
+                <tr>
+                    <td><strong>Maintenance</strong></td>
+                    <td>Facile</td>
+                    <td>Complexe</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>
+            Le choix entre ces deux architectures dépend des besoins spécifiques du réseau : taille, budget, sécurité, et évolutivité.
+        </p>
+    </div>
+
+    <footer>
+        &copy; 2025 Hsan Amine Baffoun - 3ème Info 2. Tous droits réservés.
+    </footer>
+</body>
+</html>
